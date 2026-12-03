@@ -46,6 +46,11 @@ jobs:
       working-directory: ./testing/3_lab/cov
       run: |   
         poetry run python -m unittest
+    - name: Run tests with coverage
+      working-directory: ./testing/3_lab/cov
+      run: |
+        poetry run coverage run -m unittest
+        poetry run coverage report -m >> ${GITHUB_STEP_SUMMARY}
   test_lab_4:
     runs-on: ubuntu-latest
     needs: test_lab_3

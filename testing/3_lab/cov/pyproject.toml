@@ -31,6 +31,7 @@ directory = "report"
 
 [tool.coverage.report]
 skip_empty = true
+format = "markdown"
 omit = [
     "*/tests/*",
     "test_*.py",
