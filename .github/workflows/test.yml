@@ -17,9 +17,9 @@ on:
         required: false
         type: string
         default: 'Empty'
-  schedule:
-    - cron: '05 13 * * 4'
-    - cron: '0 13 30 * *'
+  #schedule:
+  #  - cron: '05 13 * * 4'
+  #  - cron: '0 13 30 * *'
 
 jobs:
     name_test:
